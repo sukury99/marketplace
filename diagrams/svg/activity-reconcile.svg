@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1500" viewBox="0 0 1500 1500">
+<rect width="1500" height="1500" fill="#ffffff"/>
+<style>text { font-family: "Segoe UI", Arial, sans-serif; fill: #1B2836; }</style>
+<defs><marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="9" markerHeight="7" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#1B2836"/></marker></defs>
+<text x="40" y="48" font-size="18" font-weight="700" text-anchor="start">Диаграмма деятельности. Регламент сведения контуров</text>
+<circle cx="550" cy="180" r="16" fill="#fff" stroke="#1B2836" stroke-width="1.6"/>
+<text x="580" y="185" font-size="14" font-weight="600" text-anchor="start">Начало регламента</text>
+<rect x="250" y="272" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="305" font-size="15" font-weight="600" text-anchor="middle">Прочитать ядро заказов и три файла</text>
+<rect x="250" y="402" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="435" font-size="15" font-weight="600" text-anchor="middle">Проверить колонки, даты и суммы</text>
+<rect x="250" y="532" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="565" font-size="15" font-weight="600" text-anchor="middle">Сопоставить номера с заказами площадки</text>
+<rect x="250" y="662" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="695" font-size="15" font-weight="600" text-anchor="middle">Отбросить дубли, чужие номера и чужую валюту</text>
+<rect x="250" y="792" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="825" font-size="15" font-weight="600" text-anchor="middle">Исключить отмены и возвраты из NMV</text>
+<rect x="250" y="922" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="955" font-size="15" font-weight="600" text-anchor="middle">Посчитать выручку по дате заказа и по дате доставки</text>
+<rect x="250" y="1052" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="1085" font-size="15" font-weight="600" text-anchor="middle">Сравнить долю возвратов, CAC и take rate с планом</text>
+<rect x="250" y="1182" width="600" height="56" rx="28" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="550" y="1215" font-size="15" font-weight="600" text-anchor="middle">Показать журнал и дашборд</text>
+<circle cx="550" cy="1340" r="16" fill="#fff" stroke="#1B2836" stroke-width="1.6"/>
+<circle cx="550" cy="1340" r="12" fill="none" stroke="#1B2836" stroke-width="1.4"/>
+<text x="580" y="1345" font-size="14" font-weight="600" text-anchor="start">Конец</text>
+<line x1="550" y1="196" x2="550" y2="272" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="328" x2="550" y2="402" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="458" x2="550" y2="532" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="588" x2="550" y2="662" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="718" x2="550" y2="792" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="848" x2="550" y2="922" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="978" x2="550" y2="1052" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="1108" x2="550" y2="1182" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="550" y1="1238" x2="550" y2="1324" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<polygon points="1080,370 1220,430 1080,490 940,430" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="1080" y="426" font-size="13" font-weight="650" text-anchor="middle">Формат</text>
+<text x="1080" y="444" font-size="13" font-weight="650" text-anchor="middle">верен?</text>
+<line x1="850" y1="430" x2="940" y2="430" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="868" y="418" font-size="12" font-weight="600" text-anchor="start">проверка</text>
+<line x1="1220" y1="430" x2="1360" y2="430" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="1230" y="418" font-size="12" font-weight="400" text-anchor="start">нет: ошибка файла</text>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1360" viewBox="0 0 1500 1360">
+<defs><marker id="arr" viewBox="0 0 10 8" refX="9" refY="4" markerWidth="9" markerHeight="7" orient="auto"><path d="M0,0 L10,4 L0,8 Z" fill="#1B2836"/></marker><marker id="arr-white" viewBox="0 0 12 10" refX="11" refY="5" markerWidth="12" markerHeight="10" orient="auto"><path d="M0,0 L12,5 L0,10 Z" fill="#fff" stroke="#1B2836" stroke-width="1"/></marker><marker id="dia" viewBox="0 0 14 12" refX="13" refY="6" markerWidth="14" markerHeight="12" orient="auto"><path d="M0,6 L7,0 L14,6 L7,12 Z" fill="#1B2836"/></marker></defs>
+<rect width="1500" height="1360" fill="#ffffff"/>
+<style>text { font-family: "Segoe UI", Arial, sans-serif; }</style>
+<text x="24" y="34" font-size="18" font-weight="650" fill="#1B2836">Диаграмма BPMN. Онбординг продавца и модерация карточки товара</text>
+<rect x="20.0" y="56.0" width="1440.0" height="1270.0" rx="0" fill="#fff" stroke="#1B2836" stroke-width="1.6"/>
+<rect x="20.0" y="56.0" width="460.0" height="1270.0" rx="0" fill="#E7F0FA" stroke="#1B2836" stroke-width="1"/>
+<rect x="20.0" y="56.0" width="460.0" height="42.0" rx="0" fill="#E7F0FA" stroke="#1B2836" stroke-width="1"/>
+<text x="250.0" y="78.5" text-anchor="middle" font-size="14" font-weight="700" fill="#1B2836">Продавец</text>
+<line x1="480" y1="56" x2="480" y2="1326" stroke="#1B2836" stroke-width="1.2"/>
+<rect x="480.0" y="56.0" width="500.0" height="1270.0" rx="0" fill="#E7F6F1" stroke="#1B2836" stroke-width="1"/>
+<rect x="480.0" y="56.0" width="500.0" height="42.0" rx="0" fill="#E7F6F1" stroke="#1B2836" stroke-width="1"/>
+<text x="730.0" y="78.5" text-anchor="middle" font-size="14" font-weight="700" fill="#1B2836">Маркетплейс</text>
+<line x1="980" y1="56" x2="980" y2="1326" stroke="#1B2836" stroke-width="1.2"/>
+<rect x="980.0" y="56.0" width="480.0" height="1270.0" rx="0" fill="#FBF6EA" stroke="#1B2836" stroke-width="1"/>
+<rect x="980.0" y="56.0" width="480.0" height="42.0" rx="0" fill="#FBF6EA" stroke="#1B2836" stroke-width="1"/>
+<text x="1220.0" y="78.5" text-anchor="middle" font-size="14" font-weight="700" fill="#1B2836">Модератор контента</text>
+<line x1="1460" y1="56" x2="1460" y2="1326" stroke="#1B2836" stroke-width="1.2"/>
+<circle cx="250" cy="140" r="15" fill="#fff" stroke="#1B2836" stroke-width="1.6"/>
+<rect x="90.0" y="180.0" width="320.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="250.0" y="198.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Подать заявку и загрузить документы</text>
+<rect x="560.0" y="300.0" width="340.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="730.0" y="318.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Проверить реквизиты и договор оферты</text>
+<polygon points="730,452 748,470 730,488 712,470" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<path d="M 723,463 L 737,477 M 737,463 L 723,477" stroke="#1B2836" stroke-width="1.6"/>
+<rect x="815.5" y="449.0" width="129.0" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="880.0" y="464.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">Проверка пройдена?</text>
+<rect x="100.0" y="438.0" width="300.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="250.0" y="456.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Исправить документы</text>
+<rect x="570.0" y="540.0" width="320.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="730.0" y="558.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Открыть кабинет продавца</text>
+<rect x="80.0" y="680.0" width="340.0" height="52.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="250.0" y="698.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Создать карточку: описание, фото,</text>
+<text x="250.0" y="716.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">габариты</text>
+<rect x="1040.0" y="820.0" width="360.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="1220.0" y="838.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Проверить карточку на правила площадки</text>
+<polygon points="1220,972 1238,990 1220,1008 1202,990" fill="#fff" stroke="#1B2836" stroke-width="1.5"/>
+<path d="M 1213,983 L 1227,997 M 1227,983 L 1213,997" stroke="#1B2836" stroke-width="1.6"/>
+<rect x="985.5" y="969.0" width="129.0" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="1050.0" y="984.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">Карточка одобрена?</text>
+<rect x="110.0" y="958.0" width="280.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="250.0" y="976.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Внести правки в карточку</text>
+<rect x="580.0" y="1100.0" width="300.0" height="34.0" rx="8" fill="#ffffff" stroke="#1B2836" stroke-width="1.5"/>
+<text x="730.0" y="1118.5" text-anchor="middle" font-size="14" font-weight="400" fill="#1B2836">Опубликовать товар в каталоге</text>
+<circle cx="730" cy="1240" r="16" fill="#fff" stroke="#1B2836" stroke-width="3.2"/><circle cx="730" cy="1240" r="12" fill="#fff" stroke="#1B2836" stroke-width="1.4"/>
+<path d="M 250.0,155.0 L 250.0,180.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 250.0,214.0 L 250.0,282.0 L 730.0,282.0 L 730.0,300.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 730.0,334.0 L 730.0,452.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 712.0,470.0 L 400.0,455.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="541.9" y="473.0" width="28.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="556.0" y="488.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">нет</text>
+<path d="M 100.0,455.0 L 52.0,455.0 L 52.0,317.0 L 560.0,317.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 730.0,488.0 L 730.0,540.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="749.3" y="489.0" width="21.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="760.0" y="504.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">да</text>
+<path d="M 730.0,574.0 L 730.0,627.0 L 250.0,627.0 L 250.0,680.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 250.0,732.0 L 250.0,776.0 L 1220.0,776.0 L 1220.0,820.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 1220.0,854.0 L 1220.0,972.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 1202.0,990.0 L 390.0,975.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="781.9" y="961.0" width="28.2" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="796.0" y="976.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">нет</text>
+<path d="M 110.0,975.0 L 52.0,975.0 L 52.0,837.0 L 1040.0,837.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M 1220.0,1008.0 L 1220.0,1054.0 L 730.0,1054.0 L 730.0,1100.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="1173.3" y="1011.0" width="21.4" height="18.0" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="1184.0" y="1026.0" text-anchor="middle" font-size="12" font-weight="600" fill="#1B2836">да</text>
+<path d="M 730.0,1134.0 L 730.0,1224.0" fill="none" stroke="#1B2836" stroke-width="1.4" marker-end="url(#arr)"/>
+</svg>

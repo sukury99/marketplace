@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+~$*.docx
+_docx_media/
+
+Сазыкин*
+Microsoft Word Document.docx
+
+docs/*.py
+docs/img/shot-*.png
+diagrams/*.py
+diagrams/_test.html
+diagrams/svg/_test.svg
+diagrams/Диаграммы.docx
+
+node_modules/
+server/*.sqlite
+server/*.sqlite-journal
+server/*.sqlite-wal
+server/*.sqlite-shm
+dist/
+docs/
