@@ -375,12 +375,20 @@
     return `<svg viewBox="0 0 400 500" role="img" aria-hidden="true">${common}${shapes[motif] || shapes.vase}</svg>`;
   }
 
+  const PROMOS = {
+    WELCOME5: { type: "percent", value: 5, minSubtotal: 0 },
+    PUPLY10: { type: "percent", value: 10, minSubtotal: 0 },
+    SEASON15: { type: "percent", value: 15, minSubtotal: 5000 },
+    FIX500: { type: "fixed", value: 500, minSubtotal: 2000 },
+  };
+
   window.PuplyData = {
     CATEGORIES,
     COVERS,
     COMMISSION,
     CITIES,
     SPEND,
+    PROMOS,
     shops,
     products,
     users,

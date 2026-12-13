@@ -226,8 +226,16 @@
     let discount = 0;
     const promo = form.promo.trim().toUpperCase();
     const subtotal = cartSubtotal();
-    if (promo && promo !== "PUPLY10") return { ok: false, error: "Такого промокода нет." };
-    if (promo === "PUPLY10") discount = Math.round(subtotal * 0.1);
+    if (promo) {
+      const rule = D.PROMOS && D.PROMOS[promo];
+      if (!rule) return { ok: false, error: "Такого промокода нет." };
+      if (subtotal < (rule.minSubtotal || 0)) {
+        return { ok: false, error: `Промокод действует при заказе от ${rule.minSubtotal} ₽.` };
+      }
+      discount = rule.type === "fixed"
+        ? Math.min(subtotal, rule.value)
+        : Math.round(subtotal * (rule.value / 100));
+    }
     const option = deliveryOptions(state.city).find((item) => item.id === form.method);
     let buyerId = current ? current.id : "guest";
     const email = (form.email || "").trim().toLowerCase();
